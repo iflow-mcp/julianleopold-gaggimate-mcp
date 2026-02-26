@@ -1,0 +1,547 @@
+[2026-02-26 16:33:23] [SUCCESS] 步骤1: 获取项目完成 - github_url=julianleopold/gaggimate-mcp, fork_url=https://github.com/iflow-mcp/julianleopold-gaggimate-mcp
+[2026-02-26 16:33:23] [START] 步骤2: 阅读代码
+[2026-02-26 16:33:40] [INFO] 项目语言: python
+[2026-02-26 16:33:56] [SUCCESS] 步骤2: 阅读代码完成 - 项目类型: MCP服务端, 使用FastMCP协议, 支持stdio传输, 语言: python
+[2026-02-26 16:33:56] [START] 步骤3: 本地测试
+[2026-02-26 16:34:20] [INFO] 包名: iflow-mcp_julianleopold-gaggimate-mcp-python
+Building source distribution...
+running egg_info
+creating src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info
+writing src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/PKG-INFO
+writing dependency_links to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/dependency_links.txt
+writing entry points to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/entry_points.txt
+writing requirements to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/requires.txt
+writing top-level names to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/top_level.txt
+writing manifest file 'src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt'
+reading manifest file 'src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt'
+running sdist
+running egg_info
+writing src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/PKG-INFO
+writing dependency_links to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/dependency_links.txt
+writing entry points to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/entry_points.txt
+writing requirements to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/requires.txt
+writing top-level names to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/top_level.txt
+reading manifest file 'src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt'
+running check
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/api
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/models
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/parsers
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/storage
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/tools
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/transformers
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/utils
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info
+creating iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying files to iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0...
+copying LICENSE -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0
+copying README.md -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0
+copying pyproject.toml -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0
+copying src/gaggimate_mcp/__init__.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp
+copying src/gaggimate_mcp/config.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp
+copying src/gaggimate_mcp/diagnostics.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp
+copying src/gaggimate_mcp/errors.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp
+copying src/gaggimate_mcp/logging_config.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp
+copying src/gaggimate_mcp/resources.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp
+copying src/gaggimate_mcp/server.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp
+copying src/gaggimate_mcp/api/__init__.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/api
+copying src/gaggimate_mcp/api/http.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/api
+copying src/gaggimate_mcp/api/websocket.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/api
+copying src/gaggimate_mcp/models/__init__.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/models
+copying src/gaggimate_mcp/models/profile.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/models
+copying src/gaggimate_mcp/models/rating.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/models
+copying src/gaggimate_mcp/models/shot.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/models
+copying src/gaggimate_mcp/parsers/__init__.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/parsers
+copying src/gaggimate_mcp/parsers/index.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/parsers
+copying src/gaggimate_mcp/parsers/shot.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/parsers
+copying src/gaggimate_mcp/storage/__init__.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/storage
+copying src/gaggimate_mcp/storage/markdown.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/storage
+copying src/gaggimate_mcp/storage/profiles.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/storage
+copying src/gaggimate_mcp/storage/ratings.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/storage
+copying src/gaggimate_mcp/tools/__init__.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/tools
+copying src/gaggimate_mcp/transformers/__init__.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/transformers
+copying src/gaggimate_mcp/transformers/shot.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/transformers
+copying src/gaggimate_mcp/utils/__init__.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/gaggimate_mcp/utils
+copying src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/PKG-INFO -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info
+copying src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info
+copying src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/dependency_links.txt -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info
+copying src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/entry_points.txt -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info
+copying src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/requires.txt -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info
+copying src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/top_level.txt -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info
+copying tests/test_api_websocket.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_config.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_diagnostics.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_errors.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_logging.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_models_profile.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_models_rating.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_models_shot.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_parsers_index.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_parsers_shot.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_resources.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_storage_markdown.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying tests/test_transformers_shot.py -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/tests
+copying src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt -> iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info
+Writing iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0/setup.cfg
+Creating tar archive
+removing 'iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0' (and everything under it)
+Building wheel from source distribution...
+running egg_info
+writing src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/PKG-INFO
+writing dependency_links to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/dependency_links.txt
+writing entry points to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/entry_points.txt
+writing requirements to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/requires.txt
+writing top-level names to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/top_level.txt
+reading manifest file 'src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt'
+running bdist_wheel
+running build
+running build_py
+creating build/lib/gaggimate_mcp
+copying src/gaggimate_mcp/config.py -> build/lib/gaggimate_mcp
+copying src/gaggimate_mcp/server.py -> build/lib/gaggimate_mcp
+copying src/gaggimate_mcp/__init__.py -> build/lib/gaggimate_mcp
+copying src/gaggimate_mcp/errors.py -> build/lib/gaggimate_mcp
+copying src/gaggimate_mcp/diagnostics.py -> build/lib/gaggimate_mcp
+copying src/gaggimate_mcp/logging_config.py -> build/lib/gaggimate_mcp
+copying src/gaggimate_mcp/resources.py -> build/lib/gaggimate_mcp
+creating build/lib/gaggimate_mcp/api
+copying src/gaggimate_mcp/api/websocket.py -> build/lib/gaggimate_mcp/api
+copying src/gaggimate_mcp/api/http.py -> build/lib/gaggimate_mcp/api
+copying src/gaggimate_mcp/api/__init__.py -> build/lib/gaggimate_mcp/api
+creating build/lib/gaggimate_mcp/tools
+copying src/gaggimate_mcp/tools/__init__.py -> build/lib/gaggimate_mcp/tools
+creating build/lib/gaggimate_mcp/models
+copying src/gaggimate_mcp/models/shot.py -> build/lib/gaggimate_mcp/models
+copying src/gaggimate_mcp/models/profile.py -> build/lib/gaggimate_mcp/models
+copying src/gaggimate_mcp/models/__init__.py -> build/lib/gaggimate_mcp/models
+copying src/gaggimate_mcp/models/rating.py -> build/lib/gaggimate_mcp/models
+creating build/lib/gaggimate_mcp/storage
+copying src/gaggimate_mcp/storage/ratings.py -> build/lib/gaggimate_mcp/storage
+copying src/gaggimate_mcp/storage/markdown.py -> build/lib/gaggimate_mcp/storage
+copying src/gaggimate_mcp/storage/profiles.py -> build/lib/gaggimate_mcp/storage
+copying src/gaggimate_mcp/storage/__init__.py -> build/lib/gaggimate_mcp/storage
+creating build/lib/gaggimate_mcp/utils
+copying src/gaggimate_mcp/utils/__init__.py -> build/lib/gaggimate_mcp/utils
+creating build/lib/gaggimate_mcp/parsers
+copying src/gaggimate_mcp/parsers/shot.py -> build/lib/gaggimate_mcp/parsers
+copying src/gaggimate_mcp/parsers/index.py -> build/lib/gaggimate_mcp/parsers
+copying src/gaggimate_mcp/parsers/__init__.py -> build/lib/gaggimate_mcp/parsers
+creating build/lib/gaggimate_mcp/transformers
+copying src/gaggimate_mcp/transformers/shot.py -> build/lib/gaggimate_mcp/transformers
+copying src/gaggimate_mcp/transformers/__init__.py -> build/lib/gaggimate_mcp/transformers
+running egg_info
+writing src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/PKG-INFO
+writing dependency_links to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/dependency_links.txt
+writing entry points to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/entry_points.txt
+writing requirements to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/requires.txt
+writing top-level names to src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/top_level.txt
+reading manifest file 'src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info/SOURCES.txt'
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/gaggimate_mcp
+copying build/lib/gaggimate_mcp/config.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp
+copying build/lib/gaggimate_mcp/server.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp
+creating build/bdist.linux-x86_64/wheel/gaggimate_mcp/api
+copying build/lib/gaggimate_mcp/api/websocket.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/api
+copying build/lib/gaggimate_mcp/api/http.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/api
+copying build/lib/gaggimate_mcp/api/__init__.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/api
+creating build/bdist.linux-x86_64/wheel/gaggimate_mcp/tools
+copying build/lib/gaggimate_mcp/tools/__init__.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/tools
+copying build/lib/gaggimate_mcp/__init__.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp
+copying build/lib/gaggimate_mcp/errors.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp
+copying build/lib/gaggimate_mcp/diagnostics.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp
+creating build/bdist.linux-x86_64/wheel/gaggimate_mcp/models
+copying build/lib/gaggimate_mcp/models/shot.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/models
+copying build/lib/gaggimate_mcp/models/profile.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/models
+copying build/lib/gaggimate_mcp/models/__init__.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/models
+copying build/lib/gaggimate_mcp/models/rating.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/models
+creating build/bdist.linux-x86_64/wheel/gaggimate_mcp/storage
+copying build/lib/gaggimate_mcp/storage/ratings.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/storage
+copying build/lib/gaggimate_mcp/storage/markdown.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/storage
+copying build/lib/gaggimate_mcp/storage/profiles.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/storage
+copying build/lib/gaggimate_mcp/storage/__init__.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/storage
+copying build/lib/gaggimate_mcp/logging_config.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp
+creating build/bdist.linux-x86_64/wheel/gaggimate_mcp/utils
+copying build/lib/gaggimate_mcp/utils/__init__.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/utils
+creating build/bdist.linux-x86_64/wheel/gaggimate_mcp/parsers
+copying build/lib/gaggimate_mcp/parsers/shot.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/parsers
+copying build/lib/gaggimate_mcp/parsers/index.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/parsers
+copying build/lib/gaggimate_mcp/parsers/__init__.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/parsers
+creating build/bdist.linux-x86_64/wheel/gaggimate_mcp/transformers
+copying build/lib/gaggimate_mcp/transformers/shot.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/transformers
+copying build/lib/gaggimate_mcp/transformers/__init__.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp/transformers
+copying build/lib/gaggimate_mcp/resources.py -> build/bdist.linux-x86_64/wheel/./gaggimate_mcp
+running install_egg_info
+Copying src/iflow_mcp_julianleopold_gaggimate_mcp_python.egg-info to build/bdist.linux-x86_64/wheel/./iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0.dist-info/WHEEL
+creating '/app/auto-mcp-upload/data/10304/dist/.tmp-s_zus3wv/iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'gaggimate_mcp/__init__.py'
+adding 'gaggimate_mcp/config.py'
+adding 'gaggimate_mcp/diagnostics.py'
+adding 'gaggimate_mcp/errors.py'
+adding 'gaggimate_mcp/logging_config.py'
+adding 'gaggimate_mcp/resources.py'
+adding 'gaggimate_mcp/server.py'
+adding 'gaggimate_mcp/api/__init__.py'
+adding 'gaggimate_mcp/api/http.py'
+adding 'gaggimate_mcp/api/websocket.py'
+adding 'gaggimate_mcp/models/__init__.py'
+adding 'gaggimate_mcp/models/profile.py'
+adding 'gaggimate_mcp/models/rating.py'
+adding 'gaggimate_mcp/models/shot.py'
+adding 'gaggimate_mcp/parsers/__init__.py'
+adding 'gaggimate_mcp/parsers/index.py'
+adding 'gaggimate_mcp/parsers/shot.py'
+adding 'gaggimate_mcp/storage/__init__.py'
+adding 'gaggimate_mcp/storage/markdown.py'
+adding 'gaggimate_mcp/storage/profiles.py'
+adding 'gaggimate_mcp/storage/ratings.py'
+adding 'gaggimate_mcp/tools/__init__.py'
+adding 'gaggimate_mcp/transformers/__init__.py'
+adding 'gaggimate_mcp/transformers/shot.py'
+adding 'gaggimate_mcp/utils/__init__.py'
+adding 'iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0.dist-info/licenses/LICENSE'
+adding 'iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0.dist-info/METADATA'
+adding 'iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0.dist-info/WHEEL'
+adding 'iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0.dist-info/entry_points.txt'
+adding 'iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0.dist-info/top_level.txt'
+adding 'iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built dist/iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0.tar.gz
+Successfully built dist/iflow_mcp_julianleopold_gaggimate_mcp_python-0.1.0-py3-none-any.whl
+2026-02-26 16:34:57 - INFO - 🚀 启动FastMCP服务器: /app/auto-mcp-upload/.venv/bin/python -m mcp run data/10304/src/gaggimate_mcp/server.py (工作目录: /app/auto-mcp-upload/data/10304)
+2026-02-26 16:34:58 - ERROR - ❌ 服务器启动失败: /app/auto-mcp-upload/.venv/bin/python: Error while finding module specification for ' mcp run data/10304/src/gaggimate_mcp/server.py' (ModuleNotFoundError: No module named ' mcp run data/10304/src/gaggimate_mcp/server'). Try using ' mcp run data/10304/src/gaggimate_mcp/server' instead of ' mcp run data/10304/src/gaggimate_mcp/server.py' as the module name.
+
+2026-02-26 16:34:58 - ERROR - ❌ 清理资源时发生错误: 
+
+🔄 开始FastMCP测试...
+
+❌ FastMCP测试失败！请检查服务器配置和构建
+2026-02-26 16:35:01 - INFO - 🚀 启动FastMCP服务器: /app/auto-mcp-upload/.venv/bin/python -m mcp run src/gaggimate_mcp/server.py (工作目录: /app/auto-mcp-upload/data/10304)
+2026-02-26 16:35:02 - ERROR - ❌ 服务器启动失败: /app/auto-mcp-upload/.venv/bin/python: Error while finding module specification for ' mcp run src/gaggimate_mcp/server.py' (ModuleNotFoundError: No module named ' mcp run src/gaggimate_mcp/server'). Try using ' mcp run src/gaggimate_mcp/server' instead of ' mcp run src/gaggimate_mcp/server.py' as the module name.
+
+2026-02-26 16:35:02 - ERROR - ❌ 清理资源时发生错误: 
+
+🔄 开始FastMCP测试...
+
+❌ FastMCP测试失败！请检查服务器配置和构建
+2026-02-26 16:35:09 - INFO - 🚀 启动FastMCP服务器: /app/auto-mcp-upload/.venv/bin/python src/gaggimate_mcp/server.py (工作目录: /app/auto-mcp-upload/data/10304)
+2026-02-26 16:35:10 - ERROR - ❌ 服务器启动失败: {"knowledge_dir": "knowledge", "coffees_dir": "coffees", "user_dir": "user", "event": "resources_registered", "level": "info", "timestamp": "2026-02-26T16:35:10.239325Z"}
+
+2026-02-26 16:35:10 - ERROR - ❌ 清理资源时发生错误: 
+
+🔄 开始FastMCP测试...
+
+❌ FastMCP测试失败！请检查服务器配置和构建
+2026-02-26 16:36:03 - INFO - 🚀 启动FastMCP服务器: /app/auto-mcp-upload/.venv/bin/python -m gaggimate_mcp (工作目录: /app/auto-mcp-upload/data/10304)
+2026-02-26 16:36:04 - ERROR - ❌ 服务器启动失败: /app/auto-mcp-upload/.venv/bin/python: No module named  gaggimate_mcp
+
+2026-02-26 16:36:04 - ERROR - ❌ 清理资源时发生错误: 
+
+🔄 开始FastMCP测试...
+
+❌ FastMCP测试失败！请检查服务器配置和构建
+2026-02-26 16:36:14 - INFO - 🚀 启动FastMCP服务器: /app/auto-mcp-upload/.venv/bin/python -m gaggimate_mcp (工作目录: /app/auto-mcp-upload/data/10304)
+2026-02-26 16:36:15 - ERROR - ❌ 服务器启动失败: /app/auto-mcp-upload/.venv/bin/python: No module named  gaggimate_mcp
+
+2026-02-26 16:36:15 - ERROR - ❌ 清理资源时发生错误: 
+
+🔄 开始FastMCP测试...
+
+❌ FastMCP测试失败！请检查服务器配置和构建
+2026-02-26 16:36:42 - INFO - 🚀 启动FastMCP服务器: python3 /app/auto-mcp-upload/data/10304/run_server.py (工作目录: /app/auto-mcp-upload/data/10304)
+2026-02-26 16:36:43 - INFO - ✅ FastMCP服务器启动成功
+2026-02-26 16:36:43 - INFO - 📤 发送FastMCP请求: initialize
+2026-02-26 16:36:43 - INFO - 📥 收到FastMCP响应: 1
+2026-02-26 16:36:43 - INFO - ✅ FastMCP初始化成功
+2026-02-26 16:36:43 - INFO - 📤 发送FastMCP请求: tools/list
+2026-02-26 16:36:43 - INFO - 📥 收到FastMCP响应: 2
+2026-02-26 16:36:43 - INFO - 🛠️  成功获取到 10 个FastMCP工具:
+2026-02-26 16:36:43 - INFO -    1. manage_profile
+2026-02-26 16:36:43 - INFO -       描述: Manage espresso brewing profiles on the Gaggimate espresso machine.
+
+    Args:
+        action: Action to perform:
+            - 'list': List all available profiles
+            - 'get': Get a specific profile by ID
+            - 'create': Create a new profile (requires profile_name, temperature, phases)
+            - 'update': Update an existing profile. Supports PARTIAL UPDATES - only provide
+              the fields you want to change. Requires profile_id or profile_name to identify
+              the profile. Omitted fields will keep their existing values.
+            - 'delete': Delete an existing profile (SAFETY: Only AI-created profiles
+              with ' [AI]' suffix can be deleted. Requires confirm_delete=True)
+            - 'select': Select a profile as the active brewing profile. The machine will
+              use this profile for the next espresso shot. Requires profile_id or profile_name.
+        profile_id: Profile ID (required for 'get' and 'delete', optional for 'update')
+        confirm_delete: Must be True to confirm profile deletion. This is a safety
+            measure to prevent accidental deletions. Only profiles with the ' [AI]'
+            suffix can be deleted by the agent.
+        profile_name: Profile name. IMPORTANT: For agent-created profiles, always add ' [AI]'
+            suffix (e.g., 'Ethiopian Light [AI]') so users can identify AI-created profiles.
+            Design note: We use a suffix (not prefix) because profile names are displayed
+            in lists on small screens - "Amizade [AI]" keeps the meaningful name visible,
+            whereas "[AI] Amizade" would sort all AI profiles together alphabetically.
+        temperature: Water temperature in Celsius, typically 88-96°C (required for 'create',
+            optional for 'update' - omit to keep existing value)
+        phases: Array of brewing phases (required for 'create', optional for 'update' -
+            omit to keep existing phases). Each phase object:
+            - name (str): Phase display name (e.g., 'Pre-infusion', 'Extraction', 'Decline')
+            - phase (str): Phase type - 'preinfusion', 'brew', or 'decline'
+            - duration (int): Maximum duration in seconds
+            - valve (int): Valve setting, typically 1
+            - temperature (int): Phase-specific temp offset, typically 0
+            - pump (object): Pump control settings:
+                - target (str): 'pressure' or 'flow'
+                - pressure (float): Pressure in bar (0-12)
+                - flow (float): Flow rate in ml/s
+            - transition (object): How to transition into this phase:
+                - type (str): 'instant', 'linear', 'ease-in', or 'ease-out'
+                - duration (int): Transition duration in seconds
+                - adaptive (bool): Whether transition adapts to conditions
+            - targets (array, optional): Stop conditions to exit phase early:
+                - type (str): 'pressure', 'flow', 'volumetric', or 'pumped'
+                - operator (str): 'gte' (>=) or 'lte' (<=)
+                - value (float): Threshold value
+
+        Example phases for a classic espresso profile:
+        [
+            {"name": "Pre-infusion", "phase": "preinfusion", "valve": 1, "duration": 8,
+             "temperature": 0, "pump": {"target": "flow", "pressure": 3, "flow": 2},
+             "transition": {"type": "instant", "duration": 0, "adaptive": true}},
+            {"name": "Extraction", "phase": "brew", "valve": 1, "duration": 30,
+             "temperature": 0, "pump": {"target": "pressure", "pressure": 9, "flow": 0},
+             "transition": {"type": "ease-in", "duration": 3, "adaptive": true},
+             "targets": [{"type": "volumetric", "operator": "gte", "value": 36}]}
+        ]
+
+    Returns:
+        JSON string with result
+    
+2026-02-26 16:36:43 - INFO -       参数: ['action', 'profile_id', 'profile_name', 'temperature', 'phases', 'confirm_delete']
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO -    2. analyze_shot
+2026-02-26 16:36:43 - INFO -       描述: Get comprehensive shot analysis.
+
+    Args:
+        shot_id: Shot ID to analyze (will be normalized to 6 digits)
+        detail: Diagnostic detail level. Options:
+            - "summary" (default): Key indicators only — resistance,
+              channeling risk, temperature stability, profile compliance.
+              Use for quick assessments and triage.
+            - "per_phase": Full diagnostics plus per-phase breakdowns
+              (preinfusion/brew/decline metrics) without samples.
+              Use to identify which phase has an issue.
+            - "per_phase_detailed": Everything in per_phase plus ~5
+              averaged samples per phase showing the curve shape.
+              Use after per_phase to see pressure/flow trends.
+
+    Returns:
+        JSON string with shot analysis
+    
+2026-02-26 16:36:43 - INFO -       参数: ['shot_id', 'detail']
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO -    3. manage_shot_notes
+2026-02-26 16:36:43 - INFO -       描述: Manage shot notes and ratings.
+
+    This tool syncs feedback to the Gaggimate device (via WebSocket API) and saves
+    a local backup. The device is the source of truth for all shot notes.
+
+    Args:
+        shot_id: Shot ID (e.g., "100" or "000100" - will be normalized)
+        action: Action to perform - "update" or "get" (default: "update")
+        rating: Star rating (0-5, optional)
+        notes: Tasting notes (optional)
+        balance_taste: Taste balance - "bitter", "balanced", or "sour" (optional)
+        grind_setting: Grinder setting used (optional)
+        dose_in: Coffee dose in grams (optional)
+        dose_out: Espresso output in grams (optional)
+        sync_to_device: Whether to sync to Gaggimate device (default: True)
+
+    Returns:
+        JSON string with result
+    
+2026-02-26 16:36:43 - INFO -       参数: ['shot_id', 'action', 'rating', 'notes', 'balance_taste', 'grind_setting', 'dose_in', 'dose_out', 'sync_to_device']
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO -    4. diagnose_connection
+2026-02-26 16:36:43 - INFO -       描述: Run connection diagnostics to troubleshoot device connectivity issues.
+
+    This tool checks:
+    - Device reachability (ping)
+    - HTTP port accessibility
+    - API endpoint availability
+    - HTTPS misconfiguration
+    - Network latency issues
+
+    Returns:
+        JSON string with diagnostic results and troubleshooting recommendations
+    
+2026-02-26 16:36:43 - INFO -       参数: []
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO -    5. list_recent_shots
+2026-02-26 16:36:43 - INFO -       描述: List recent shots with optional filtering.
+
+    Args:
+        limit: Number of shots to return (default 10, max 50)
+
+    Returns:
+        JSON string with list of recent shots
+    
+2026-02-26 16:36:43 - INFO -       参数: ['limit']
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO -    6. manage_coffee
+2026-02-26 16:36:43 - INFO -       描述: Manage coffee tracking files in the coffees/ directory.
+
+    Each coffee gets its own markdown file with bean identity, a narrative
+    brewing approach, a brewing journal (dated analysis entries), and key
+    insights. Raw shot numbers live on the device — this file stores
+    *thinking* and *learnings*.
+
+    Args:
+        action: Action to perform:
+            - 'list': List all coffee files
+            - 'read': Read a specific coffee file (requires coffee_name)
+            - 'create': Create a new coffee file (requires coffee_name and roaster)
+            - 'log_entry': Append a brewing journal entry (analysis, not raw numbers)
+            - 'update': Overwrite a coffee file with new content
+            - 'delete': Delete a coffee file
+        coffee_name: Coffee name (used for file identification)
+        roaster: Roaster name (required for 'create')
+        origin: Country/region of origin
+        process: Processing method (e.g. "Washed", "Natural")
+        variety: Coffee variety (e.g. "Yellow Catuai")
+        roast_level: Roast level (e.g. "Medium", "Light")
+        roast_date: Roast date as string
+        bag_size: Bag size (e.g. "250g")
+        roaster_notes: Tasting notes from the roaster
+        freshness_note: Freshness window note
+        approach: Narrative brewing approach — profile choice, pressure logic,
+            starting parameters, and reasoning (for 'create')
+        entry_date: Date of journal entry (for 'log_entry', defaults to today)
+        entry_headline: Journal entry headline, e.g. "Grind 10, Lever Decline [AI] — 4/5"
+            (for 'log_entry')
+        entry_body: Freeform analysis — what worked, what didn't, what to try next
+            (for 'log_entry')
+        content: Full markdown content (for 'update' action)
+
+    Returns:
+        JSON string with result
+    
+2026-02-26 16:36:43 - INFO -       参数: ['action', 'coffee_name', 'roaster', 'origin', 'process', 'variety', 'roast_level', 'roast_date', 'bag_size', 'roaster_notes', 'freshness_note', 'approach', 'entry_date', 'entry_headline', 'entry_body', 'content']
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO -    7. manage_user_setup
+2026-02-26 16:36:43 - INFO -       描述: Manage the user setup file (equipment, preferences, workflow).
+
+    The user setup file stores equipment details, flavor preferences, and workflow
+    notes. Read it via gaggimate://user/setup resource; write/update via this tool.
+
+    Args:
+        action: Action to perform:
+            - 'read': Read current user setup (returns content or template guidance)
+            - 'write': Create or overwrite the user setup file
+        content: Full markdown content for the user setup file (required for 'write')
+
+    Returns:
+        JSON string with result
+    
+2026-02-26 16:36:43 - INFO -       参数: ['action', 'content']
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO -    8. manage_grind_map
+2026-02-26 16:36:43 - INFO -       描述: Manage the grind map — a record of successful grind settings.
+
+    The grind map tracks which grind settings worked for which coffees,
+    building a personal reference over time. Read via gaggimate://user/grind-map
+    resource; write/update via this tool.
+
+    Args:
+        action: Action to perform:
+            - 'read': Read current grind map
+            - 'write': Create or overwrite the entire grind map
+            - 'add_entry': Append a successful grind setting row
+            - 'init': Initialize a fresh grind map from template
+        content: Full markdown content (for 'write' action)
+        coffee: Coffee name (for 'add_entry')
+        roast: Roast level (for 'add_entry')
+        process: Processing method (for 'add_entry')
+        origin: Origin country (for 'add_entry')
+        days_off_roast: Days since roast (for 'add_entry', default "—")
+        grind: Grind setting (for 'add_entry')
+        profile: Profile used (for 'add_entry')
+        ratio: Brew ratio (for 'add_entry', e.g. "1:2")
+        temp: Temperature (for 'add_entry', e.g. "93°C")
+        rating: Rating (for 'add_entry', e.g. "4")
+        date: Date (for 'add_entry', defaults to today)
+
+    Returns:
+        JSON string with result
+    
+2026-02-26 16:36:43 - INFO -       参数: ['action', 'content', 'coffee', 'roast', 'process', 'origin', 'days_off_roast', 'grind', 'profile', 'ratio', 'temp', 'rating', 'date']
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO -    9. manage_brewing_insights
+2026-02-26 16:36:43 - INFO -       描述: Manage the brewing insights file — cross-coffee patterns and learnings.
+
+    The brewing insights file captures what you've learned across coffees:
+    which origin/process/roast combinations respond to which profiles, general
+    patterns, and links to specific coffee files for details. Read it via
+    gaggimate://user/brewing-insights resource; write/update via this tool.
+
+    The agent should update this file when meaningful patterns emerge from
+    brewing sessions — not after every single shot, but when there's a
+    genuine learning to record (e.g. "Brazilian naturals benefit from
+    declining pressure profiles").
+
+    Args:
+        action: Action to perform:
+            - 'read': Read current brewing insights
+            - 'write': Create or overwrite the entire brewing insights file
+            - 'init': Initialize a fresh brewing insights file from template
+
+    Returns:
+        JSON string with result
+    
+2026-02-26 16:36:43 - INFO -       参数: ['action', 'content']
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO -    10. read_knowledge
+2026-02-26 16:36:43 - INFO -       描述: Access espresso knowledge files.
+
+    Knowledge files contain authoritative espresso guidance — temperature tables,
+    pressure recommendations, tasting diagnosis, profile templates, and more.
+    Always prefer these over general training data.
+
+    Args:
+        action: "list" to list available files, "read" to read a specific file.
+        filename: Name of the knowledge file to read (with or without .md extension).
+            Supports subdirectory files like "profiles/EXAMPLES" or "diagnostics/DIAGNOSTIC_TREES".
+            Required when action is "read".
+
+    Returns:
+        JSON string with file listing or file content.
+
+    Examples:
+        - read_knowledge(action="list") → list all knowledge files
+        - read_knowledge(action="read", filename="ESPRESSO_BREWING_BASICS") → read brewing basics
+        - read_knowledge(action="read", filename="PRESSURE_GUIDE") → read pressure guide
+        - read_knowledge(action="read", filename="profiles/EXAMPLES") → read profile examples
+        - read_knowledge(action="read", filename="diagnostics/TELEMETRY_PATTERNS") → read telemetry patterns
+    
+2026-02-26 16:36:43 - INFO -       参数: ['action', 'filename']
+2026-02-26 16:36:43 - INFO - 
+2026-02-26 16:36:43 - INFO - 🎉 所有FastMCP测试通过！
+2026-02-26 16:36:43 - INFO - 🧹 FastMCP服务器进程已清理
+
+🔄 开始FastMCP测试...
+
+✅ FastMCP测试成功！服务器可以正常工作
+[2026-02-26 16:36:47] [SUCCESS] 步骤3: 本地测试完成 - 测试通过, 成功获取到10个工具
+[2026-02-26 16:36:54] [START] 步骤4: 创建并推送iflow分支
